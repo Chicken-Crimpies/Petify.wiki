@@ -14,7 +14,7 @@
 ## Meetings and Stand-Ups
 1. [Week 8 Stand-Up](https://github.com/Chicken-Crimpies/Wiki/wiki/Week-8-Stand-Up)
 2. [Week 10 Stand-Up]
-3. [Weekly Meeting Minutes]
+3. [Weekly Meeting Minutes](https://github.com/Chicken-Crimpies/Wiki/wiki/Meeting-Minutes)
 
 ## Research
 1. [Consolidation of Research]

@@ -18,5 +18,6 @@
 4. [Evaluation of Existing Solutions]
 
 ## The Team
+1. [Team Overview]
 
 ## Conference & Promotional Material

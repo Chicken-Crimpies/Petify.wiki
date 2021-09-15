@@ -6,7 +6,7 @@
 ## Design Process
 1. [Summary of Problem Space]
 2. [Process]
-3. 
+3. [User Stories]
 
 ## Prototypes & Evaluation
 1. [Overview]

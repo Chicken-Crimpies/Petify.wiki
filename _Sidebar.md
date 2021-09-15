@@ -26,7 +26,7 @@
 4. [Evaluation of Existing Solutions]
 
 ## The Team
-1. [Team Overview]
+1. [Team Overview](https://github.com/Chicken-Crimpies/Wiki/wiki/The-Team)
 
 ## Conference & Promotional Material
 1. [Material](https://github.com/Chicken-Crimpies/Wiki/wiki/Material)

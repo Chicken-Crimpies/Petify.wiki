@@ -7,7 +7,7 @@ This wiki will serve as the platform for the ongoing documentation of work the t
 **Purpose One: Consolidationof Evidence** <br>
 This section serves to consolidate the significant volume of domain research previously conducted. As such, the key insights extracted from this research and the evidence gathered will be presented here. These insights serve to inform the design process of the prototype. <br>
 
-**Purpose Two: Consolidation of Evidence** <br>
+**Purpose Two: Overview of the Design Process** <br>
 Forming the bulk of this Wiki, this area aims to capture the iterative process of designing a prototype. Key information such as user stories and testing, the methods use during evaluation and the analysis of data will also be presented.<br>
 
 **Purpose Three: Documentation of Progress** <br>

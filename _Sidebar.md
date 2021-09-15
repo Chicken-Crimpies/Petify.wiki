@@ -14,7 +14,7 @@
 ## Meetings and Stand-Ups
 1. [Week 8 Stand-Up]
 2. [Week 10 Stand-Up]
-3. [Meeting Minutes]
+3. [Weekly Meeting Minutes]
 
 ## Research
 1. [Consolidation of Research]

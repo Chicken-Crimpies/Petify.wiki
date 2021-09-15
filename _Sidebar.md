@@ -26,4 +26,4 @@
 1. [Team Overview]
 
 ## Conference & Promotional Material
-1. [Insert Link Here]
+1. [Material](https://github.com/Chicken-Crimpies/Wiki/wiki/Material)

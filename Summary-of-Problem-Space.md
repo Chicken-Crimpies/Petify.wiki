@@ -2,6 +2,7 @@ There is little doubt that a portion of Australians endure mounting physiologica
 
 This raises a concerning question however, although individuals are turning to pets, are the associated physiological and psychological benefits impeded by incompatibility of the human-pet relationship? With a focus on young people, the team's concept proposal resides in addressing this question.
 <br>
+<br>
 ![](https://i.imgur.com/tbmmYyu.jpg)
 
 ***

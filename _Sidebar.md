@@ -3,7 +3,10 @@
 ## Home
 1. [Welcome](https://github.com/Chicken-Crimpies/Wiki/wiki)
 
-## Summary
+## Design Process
+1. [Summary of Problem Space]
+2. [Process]
+3. 
 
 ## Prototypes
 1. [Overview]

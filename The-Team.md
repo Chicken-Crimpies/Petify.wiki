@@ -1,7 +1,7 @@
 # Chicken Crimpies
 <br>
-TO DO:
-- Reduce the amount of text (smaller bios)
+TO DO:<br>
+- Reduce the amount of text (smaller bios) <br>
 - Insert photos for team members
 <br>
 

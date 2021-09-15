@@ -13,8 +13,6 @@ Forming the bulk of this Wiki, this area aims to capture the iterative process o
 **Purpose Three: Documentation of Progress** <br>
 Finally, the wiki will also contain a continual record of progress. This includes the biweekly team meeting minutes, and presentations for the Week 8 and 10 Stand-Ups. In doing so, a snapshot into when certain decisions were made and how they came about is presented.. <br>
 
-As the team progresses through the design process, and diligently documents the work conducted and the challenges faced, it is expected the Wiki will continue to evolve.  
-
 # Conference Poster & Promotional Material
 
 A link to the conference poster and promotional material will be inserted here when complete. <br>

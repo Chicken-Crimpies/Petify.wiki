@@ -20,7 +20,7 @@
 3. [Weekly Meeting Minutes](https://github.com/Chicken-Crimpies/Wiki/wiki/Meeting-Minutes)
 
 ## Research
-1. [Consolidation of Research]
+1. [Consolidation of Research](https://github.com/Chicken-Crimpies/Wiki/wiki/Consolidation-of-Research)
 2. [Interview Process and Insights]
 3. [Observational Research]
 4. [Evaluation of Existing Solutions]

@@ -4,7 +4,7 @@
 1. [Welcome](https://github.com/Chicken-Crimpies/Wiki/wiki)
 
 ## Design Process
-1. [Summary of Problem Space](https://github.com/Chicken-Crimpies/Petify/wiki/Summary-of-Problem-Space)
+1. [Summary of the Problem Space](https://github.com/Chicken-Crimpies/Petify/wiki/Summary-of-Problem-Space)
 2. [Process]
 3. [User Stories]
 

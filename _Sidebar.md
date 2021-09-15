@@ -11,6 +11,11 @@
 3. [Medium Fidelity]
 4. [High Fidelity]
 
+## Meetings and Stand-Ups
+1. [Week 8 Stand-Up]
+2. [Week 10 Stand-Up]
+3. [Meeting Minutes]
+
 ## Research
 1. [Consolidation of Research]
 2. [Interview Process and Insights]

@@ -1,4 +1,4 @@
-Theres little doubt that a portion of Australians endure mounting physiological, psychological and financial stresses. Enabled by new norms of living and working-from-home arrangements, and to cope with these added stresses, many have turned to pets as a source of comfort, companionship and means to enhance overall quality of life amidst a time of social isolation [1]. 
+There is little doubt that a portion of Australians endure mounting physiological, psychological and financial stresses. Enabled by new norms of living and working-from-home arrangements, and to cope with these added stresses, many have turned to pets as a source of comfort, companionship and means to enhance overall quality of life amidst a time of social isolation [1]. 
 
 This raises a concerning question however, although individuals are turning to pets, are the associated physiological and psychological benefits impeded by incompatibility of the human-pet relationship? With a focus on young people, the team's concept proposal resides in addressing this question.
 <br>
